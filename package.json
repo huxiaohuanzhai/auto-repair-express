@@ -1,0 +1,25 @@
+{
+  "name": "auto-repair-express",
+  "version": "1.0.0",
+  "description": "LLM-Driven Self-Healing Framework for Express.js Applications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test:target": "cd target-app && npx jest --forceExit --detectOpenHandles",
+    "mutate": "node index.js mutate",
+    "repair": "node index.js repair",
+    "evaluate": "node index.js evaluate"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.24.0",
+    "@babel/generator": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "@babel/types": "^7.24.0",
+    "openai": "^4.40.0",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,17 @@
+{
+  "name": "target-app",
+  "version": "1.0.0",
+  "description": "Sample Express REST API - Testbed for Self-Healing Framework",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --forceExit --detectOpenHandles --verbose"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  }
+}
